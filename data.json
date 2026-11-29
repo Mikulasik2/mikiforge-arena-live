@@ -4,12 +4,12 @@
   "status": "RUNNING",
   "started_utc": "2026-11-15T17:52:22+00:00",
   "ends_utc": "2026-12-15T17:52:22+00:00",
-  "updated_utc": "2026-11-29T19:52:47+00:00",
+  "updated_utc": "2026-11-29T20:52:47+00:00",
   "market": {
     "symbol": "BTCUSD",
     "source": "kraken_futures:PF_XBTUSD",
-    "price": 60582.0,
-    "closed_bar": "2026-11-29T18:00:00+00:00"
+    "price": 60407.0,
+    "closed_bar": "2026-11-29T19:00:00+00:00"
   },
   "agents": [
     {
@@ -1376,22 +1376,33 @@
         {
           "time": "2026-11-29T18:00:00+00:00",
           "equity": 10244.4525
+        },
+        {
+          "time": "2026-11-29T19:00:00+00:00",
+          "equity": 10244.4525
         }
       ],
       "api": {
-        "requests": 70,
-        "reserved_usd": 0.21875,
+        "requests": 71,
+        "reserved_usd": 0.221875,
         "estimated_usd": 0.039747
       }
     },
     {
       "id": "claude",
       "name": "Claude Haiku 4.5",
-      "equity": 9784.230065,
-      "return_pct": -2.158,
+      "equity": 9781.947206,
+      "return_pct": -2.181,
       "halted": false,
       "closed_trades": 13,
-      "position": null,
+      "position": {
+        "side": "LONG",
+        "entry": 60419.0814,
+        "stop": 59512.795179,
+        "take": 62835.844656,
+        "qty": 0.05398,
+        "opened_at": "2026-11-29T19:00:00+00:00"
+      },
       "curve": [
         {
           "time": "2026-11-15T16:00:00+00:00",
@@ -2748,16 +2759,42 @@
         {
           "time": "2026-11-29T18:00:00+00:00",
           "equity": 9784.2301
+        },
+        {
+          "time": "2026-11-29T19:00:00+00:00",
+          "equity": 9784.2301
         }
       ],
       "api": {
-        "requests": 70,
-        "reserved_usd": 0.7175,
-        "estimated_usd": 0.193617
+        "requests": 71,
+        "reserved_usd": 0.72775,
+        "estimated_usd": 0.196461
       }
     }
   ],
   "decisions": [
+    {
+      "agent": "claude",
+      "timestamp": "2026-11-29T20:52:47+00:00",
+      "bar": "2026-11-29T19:00:00+00:00",
+      "action": "LONG",
+      "status": "AI_RESPONSE",
+      "reason": "Strong bullish momentum after recovery from 58200 low. Price rallied +2.2% from 58460 to 60407 in last 9 hours with high volume (1087 on bar 18). Clean higher highs and higher lows",
+      "stop_pct": 0.015,
+      "take_pct": 0.04,
+      "reference_price": 60407.0
+    },
+    {
+      "agent": "gpt",
+      "timestamp": "2026-11-29T20:52:47+00:00",
+      "bar": "2026-11-29T19:00:00+00:00",
+      "action": "HOLD",
+      "status": "API_ERROR",
+      "reason": "API error; fail closed",
+      "stop_pct": 0.015,
+      "take_pct": 0.03,
+      "reference_price": 60407.0
+    },
     {
       "agent": "claude",
       "timestamp": "2026-11-29T16:52:46+00:00",
