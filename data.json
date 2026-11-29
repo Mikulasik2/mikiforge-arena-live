@@ -4,12 +4,12 @@
   "status": "RUNNING",
   "started_utc": "2026-11-15T17:52:22+00:00",
   "ends_utc": "2026-12-15T17:52:22+00:00",
-  "updated_utc": "2026-11-29T15:52:46+00:00",
+  "updated_utc": "2026-11-29T16:52:46+00:00",
   "market": {
     "symbol": "BTCUSD",
     "source": "kraken_futures:PF_XBTUSD",
-    "price": 59882.0,
-    "closed_bar": "2026-11-29T14:00:00+00:00"
+    "price": 59928.0,
+    "closed_bar": "2026-11-29T15:00:00+00:00"
   },
   "agents": [
     {
@@ -1360,29 +1360,26 @@
         {
           "time": "2026-11-29T14:00:00+00:00",
           "equity": 10244.4525
+        },
+        {
+          "time": "2026-11-29T15:00:00+00:00",
+          "equity": 10244.4525
         }
       ],
       "api": {
-        "requests": 69,
-        "reserved_usd": 0.215625,
+        "requests": 70,
+        "reserved_usd": 0.21875,
         "estimated_usd": 0.039747
       }
     },
     {
       "id": "claude",
       "name": "Claude Haiku 4.5",
-      "equity": 9784.006931,
-      "return_pct": -2.16,
+      "equity": 9784.230065,
+      "return_pct": -2.158,
       "halted": false,
-      "closed_trades": 12,
-      "position": {
-        "side": "LONG",
-        "entry": 59049.8076,
-        "stop": 58164.060486,
-        "take": 61707.048942,
-        "qty": 0.054981,
-        "opened_at": "2026-11-29T11:00:00+00:00"
-      },
+      "closed_trades": 13,
+      "position": null,
       "curve": [
         {
           "time": "2026-11-15T16:00:00+00:00",
@@ -2723,16 +2720,42 @@
         {
           "time": "2026-11-29T14:00:00+00:00",
           "equity": 9784.007
+        },
+        {
+          "time": "2026-11-29T15:00:00+00:00",
+          "equity": 9786.5362
         }
       ],
       "api": {
-        "requests": 69,
-        "reserved_usd": 0.70725,
-        "estimated_usd": 0.190823
+        "requests": 70,
+        "reserved_usd": 0.7175,
+        "estimated_usd": 0.193617
       }
     }
   ],
   "decisions": [
+    {
+      "agent": "claude",
+      "timestamp": "2026-11-29T16:52:46+00:00",
+      "bar": "2026-11-29T15:00:00+00:00",
+      "action": "CLOSE",
+      "status": "AI_RESPONSE",
+      "reason": "Price at 59928 near entry 59049.81. Recent bars show strong volatility with large drops (58375 low). Last 5 trades mostly losses (-137.37 net). Risk/reward unfavorable. Lock breake",
+      "stop_pct": 0.015,
+      "take_pct": 0.03,
+      "reference_price": 59928.0
+    },
+    {
+      "agent": "gpt",
+      "timestamp": "2026-11-29T16:52:46+00:00",
+      "bar": "2026-11-29T15:00:00+00:00",
+      "action": "HOLD",
+      "status": "API_ERROR",
+      "reason": "API error; fail closed",
+      "stop_pct": 0.015,
+      "take_pct": 0.03,
+      "reference_price": 59928.0
+    },
     {
       "agent": "claude",
       "timestamp": "2026-11-29T12:52:52+00:00",
@@ -4253,6 +4276,16 @@
     }
   ],
   "trades": [
+    {
+      "agent": "claude",
+      "side": "LONG",
+      "open_time": "2026-11-29T11:00:00+00:00",
+      "close_time": "2026-11-29T15:00:00+00:00",
+      "entry": 59049.8076,
+      "exit": 59916.0144,
+      "net_pnl": 44.354591,
+      "reason": "AGENT_CLOSE"
+    },
     {
       "agent": "gpt",
       "side": "SHORT",
