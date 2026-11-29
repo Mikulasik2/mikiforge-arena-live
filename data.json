@@ -4,19 +4,19 @@
   "status": "RUNNING",
   "started_utc": "2026-11-15T17:52:22+00:00",
   "ends_utc": "2026-12-15T17:52:22+00:00",
-  "updated_utc": "2026-11-29T11:52:46+00:00",
+  "updated_utc": "2026-11-29T12:52:52+00:00",
   "market": {
     "symbol": "BTCUSD",
     "source": "kraken_futures:PF_XBTUSD",
-    "price": 58460.0,
-    "closed_bar": "2026-11-29T10:00:00+00:00"
+    "price": 59038.0,
+    "closed_bar": "2026-11-29T11:00:00+00:00"
   },
   "agents": [
     {
       "id": "gpt",
       "name": "GPT-5 mini",
-      "equity": 10350.356847,
-      "return_pct": 3.504,
+      "equity": 10308.433351,
+      "return_pct": 3.084,
       "halted": false,
       "closed_trades": 12,
       "position": {
@@ -1351,22 +1351,33 @@
         {
           "time": "2026-11-29T10:00:00+00:00",
           "equity": 10350.3571
+        },
+        {
+          "time": "2026-11-29T11:00:00+00:00",
+          "equity": 10308.4334
         }
       ],
       "api": {
-        "requests": 68,
-        "reserved_usd": 0.2125,
+        "requests": 69,
+        "reserved_usd": 0.215625,
         "estimated_usd": 0.039747
       }
     },
     {
       "id": "claude",
       "name": "Claude Haiku 4.5",
-      "equity": 9739.875474,
-      "return_pct": -2.601,
+      "equity": 9737.602967,
+      "return_pct": -2.624,
       "halted": false,
       "closed_trades": 12,
-      "position": null,
+      "position": {
+        "side": "LONG",
+        "entry": 59049.8076,
+        "stop": 58164.060486,
+        "take": 61707.048942,
+        "qty": 0.054981,
+        "opened_at": "2026-11-29T11:00:00+00:00"
+      },
       "curve": [
         {
           "time": "2026-11-15T16:00:00+00:00",
@@ -2691,16 +2702,42 @@
         {
           "time": "2026-11-29T10:00:00+00:00",
           "equity": 9739.8755
+        },
+        {
+          "time": "2026-11-29T11:00:00+00:00",
+          "equity": 9739.8755
         }
       ],
       "api": {
-        "requests": 68,
-        "reserved_usd": 0.697,
-        "estimated_usd": 0.188
+        "requests": 69,
+        "reserved_usd": 0.70725,
+        "estimated_usd": 0.190823
       }
     }
   ],
   "decisions": [
+    {
+      "agent": "claude",
+      "timestamp": "2026-11-29T12:52:52+00:00",
+      "bar": "2026-11-29T11:00:00+00:00",
+      "action": "LONG",
+      "status": "AI_RESPONSE",
+      "reason": "Price recovered 580 points (58667→59038) in last hour after sharp 950-point selloff. Volume spike (602.8→482.8) on dip suggests support. RSI oversold near 58200 low. Entry at 59038",
+      "stop_pct": 0.015,
+      "take_pct": 0.045,
+      "reference_price": 59038.0
+    },
+    {
+      "agent": "gpt",
+      "timestamp": "2026-11-29T12:52:52+00:00",
+      "bar": "2026-11-29T11:00:00+00:00",
+      "action": "HOLD",
+      "status": "API_ERROR",
+      "reason": "API error; fail closed",
+      "stop_pct": 0.015,
+      "take_pct": 0.03,
+      "reference_price": 59038.0
+    },
     {
       "agent": "claude",
       "timestamp": "2026-11-29T08:00:08+00:00",
