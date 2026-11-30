@@ -4,29 +4,22 @@
   "status": "RUNNING",
   "started_utc": "2026-11-15T17:52:22+00:00",
   "ends_utc": "2026-12-15T17:52:22+00:00",
-  "updated_utc": "2026-11-30T07:52:46+00:00",
+  "updated_utc": "2026-11-30T08:52:47+00:00",
   "market": {
     "symbol": "BTCUSD",
     "source": "kraken_futures:PF_XBTUSD",
-    "price": 60010.0,
-    "closed_bar": "2026-11-30T06:00:00+00:00"
+    "price": 59628.0,
+    "closed_bar": "2026-11-30T07:00:00+00:00"
   },
   "agents": [
     {
       "id": "gpt",
       "name": "GPT-5 mini",
-      "equity": 10210.243835,
-      "return_pct": 2.102,
+      "equity": 10187.119888,
+      "return_pct": 1.871,
       "halted": false,
-      "closed_trades": 13,
-      "position": {
-        "side": "LONG",
-        "entry": 60383.0742,
-        "stop": 59779.243458,
-        "take": 61590.735684,
-        "qty": 0.084829,
-        "opened_at": "2026-11-30T03:00:00+00:00"
-      },
+      "closed_trades": 14,
+      "position": null,
       "curve": [
         {
           "time": "2026-11-15T16:00:00+00:00",
@@ -1431,12 +1424,16 @@
         {
           "time": "2026-11-30T06:00:00+00:00",
           "equity": 10210.2439
+        },
+        {
+          "time": "2026-11-30T07:00:00+00:00",
+          "equity": 10187.1199
         }
       ],
       "api": {
-        "requests": 73,
-        "reserved_usd": 0.228125,
-        "estimated_usd": 0.041764
+        "requests": 74,
+        "reserved_usd": 0.23125,
+        "estimated_usd": 0.04356
       }
     },
     {
@@ -2851,16 +2848,42 @@
         {
           "time": "2026-11-30T06:00:00+00:00",
           "equity": 9731.4298
+        },
+        {
+          "time": "2026-11-30T07:00:00+00:00",
+          "equity": 9731.4298
         }
       ],
       "api": {
-        "requests": 73,
-        "reserved_usd": 0.74825,
-        "estimated_usd": 0.202034
+        "requests": 74,
+        "reserved_usd": 0.7585,
+        "estimated_usd": 0.204783
       }
     }
   ],
   "decisions": [
+    {
+      "agent": "claude",
+      "timestamp": "2026-11-30T08:52:47+00:00",
+      "bar": "2026-11-30T07:00:00+00:00",
+      "action": "HOLD",
+      "status": "AI_RESPONSE",
+      "reason": "Recent price volatility and consecutive losses suggest caution. Current price at 59628 shows consolidation after sharp moves. Last 5 trades net negative (-91.53 USDT). Wait for cle",
+      "stop_pct": 0.015,
+      "take_pct": 0.03,
+      "reference_price": 59628.0
+    },
+    {
+      "agent": "gpt",
+      "timestamp": "2026-11-30T08:52:47+00:00",
+      "bar": "2026-11-30T07:00:00+00:00",
+      "action": "HOLD",
+      "status": "AI_RESPONSE",
+      "reason": "No open position; recent closed bars show mixed recovery and a fresh pullback after high volatility. Trend unclear and recent trades were losing—stay flat.",
+      "stop_pct": 0.015,
+      "take_pct": 0.03,
+      "reference_price": 59628.0
+    },
     {
       "agent": "claude",
       "timestamp": "2026-11-30T04:52:47+00:00",
@@ -4469,6 +4492,16 @@
     }
   ],
   "trades": [
+    {
+      "agent": "gpt",
+      "side": "LONG",
+      "open_time": "2026-11-30T03:00:00+00:00",
+      "close_time": "2026-11-30T07:00:00+00:00",
+      "entry": 60383.0742,
+      "exit": 59767.287609,
+      "net_pnl": -57.332571,
+      "reason": "STOP"
+    },
     {
       "agent": "claude",
       "side": "LONG",
