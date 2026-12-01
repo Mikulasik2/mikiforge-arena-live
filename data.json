@@ -4,19 +4,19 @@
   "status": "RUNNING",
   "started_utc": "2026-11-15T17:52:22+00:00",
   "ends_utc": "2026-12-15T17:52:22+00:00",
-  "updated_utc": "2026-12-01T15:52:47+00:00",
+  "updated_utc": "2026-12-01T16:52:56+00:00",
   "market": {
     "symbol": "BTCUSD",
     "source": "kraken_futures:PF_XBTUSD",
-    "price": 61027.0,
-    "closed_bar": "2026-12-01T14:00:00+00:00"
+    "price": 60971.0,
+    "closed_bar": "2026-12-01T15:00:00+00:00"
   },
   "agents": [
     {
       "id": "gpt",
       "name": "GPT-5 mini",
-      "equity": 10162.815504,
-      "return_pct": 1.628,
+      "equity": 10158.136872,
+      "return_pct": 1.581,
       "halted": false,
       "closed_trades": 15,
       "position": {
@@ -1559,19 +1559,23 @@
         {
           "time": "2026-12-01T14:00:00+00:00",
           "equity": 10162.8155
+        },
+        {
+          "time": "2026-12-01T15:00:00+00:00",
+          "equity": 10158.1369
         }
       ],
       "api": {
-        "requests": 81,
-        "reserved_usd": 0.253125,
+        "requests": 82,
+        "reserved_usd": 0.25625,
         "estimated_usd": 0.048874
       }
     },
     {
       "id": "claude",
       "name": "Claude Haiku 4.5",
-      "equity": 9757.084551,
-      "return_pct": -2.429,
+      "equity": 9754.082615,
+      "return_pct": -2.459,
       "halted": false,
       "closed_trades": 14,
       "position": {
@@ -3114,16 +3118,42 @@
         {
           "time": "2026-12-01T14:00:00+00:00",
           "equity": 9757.0845
+        },
+        {
+          "time": "2026-12-01T15:00:00+00:00",
+          "equity": 9754.0826
         }
       ],
       "api": {
-        "requests": 81,
-        "reserved_usd": 0.83025,
-        "estimated_usd": 0.224741
+        "requests": 82,
+        "reserved_usd": 0.8405,
+        "estimated_usd": 0.227576
       }
     }
   ],
   "decisions": [
+    {
+      "agent": "claude",
+      "timestamp": "2026-12-01T16:52:56+00:00",
+      "bar": "2026-12-01T15:00:00+00:00",
+      "action": "HOLD",
+      "status": "AI_RESPONSE",
+      "reason": "LONG position near entry at 60512. Price at 60971 shows +0.76% gain. Recent bars show consolidation with high volume on 14:00 bar. Last 5 trades net negative. Continue monitoring f",
+      "stop_pct": 0.015,
+      "take_pct": 0.03,
+      "reference_price": 60971.0
+    },
+    {
+      "agent": "gpt",
+      "timestamp": "2026-12-01T16:52:56+00:00",
+      "bar": "2026-12-01T15:00:00+00:00",
+      "action": "HOLD",
+      "status": "API_ERROR",
+      "reason": "API error; fail closed",
+      "stop_pct": 0.015,
+      "take_pct": 0.03,
+      "reference_price": 60971.0
+    },
     {
       "agent": "claude",
       "timestamp": "2026-12-01T12:52:48+00:00",
