@@ -4,22 +4,29 @@
   "status": "RUNNING",
   "started_utc": "2026-11-15T17:52:22+00:00",
   "ends_utc": "2026-12-15T17:52:22+00:00",
-  "updated_utc": "2026-12-01T07:52:49+00:00",
+  "updated_utc": "2026-12-01T08:52:50+00:00",
   "market": {
     "symbol": "BTCUSD",
     "source": "kraken_futures:PF_XBTUSD",
-    "price": 60511.0,
-    "closed_bar": "2026-12-01T06:00:00+00:00"
+    "price": 60639.0,
+    "closed_bar": "2026-12-01T07:00:00+00:00"
   },
   "agents": [
     {
       "id": "gpt",
       "name": "GPT-5 mini",
-      "equity": 10134.452743,
-      "return_pct": 1.345,
+      "equity": 10130.905889,
+      "return_pct": 1.309,
       "halted": false,
       "closed_trades": 15,
-      "position": null,
+      "position": {
+        "side": "LONG",
+        "entry": 60651.1278,
+        "stop": 60044.616522,
+        "take": 61864.150356,
+        "qty": 0.083547,
+        "opened_at": "2026-12-01T07:00:00+00:00"
+      },
       "curve": [
         {
           "time": "2026-11-15T16:00:00+00:00",
@@ -1520,19 +1527,23 @@
         {
           "time": "2026-12-01T06:00:00+00:00",
           "equity": 10134.4527
+        },
+        {
+          "time": "2026-12-01T07:00:00+00:00",
+          "equity": 10134.4527
         }
       ],
       "api": {
-        "requests": 79,
-        "reserved_usd": 0.246875,
-        "estimated_usd": 0.047162
+        "requests": 80,
+        "reserved_usd": 0.25,
+        "estimated_usd": 0.048874
       }
     },
     {
       "id": "claude",
       "name": "Claude Haiku 4.5",
-      "equity": 9729.748917,
-      "return_pct": -2.703,
+      "equity": 9736.610485,
+      "return_pct": -2.634,
       "halted": false,
       "closed_trades": 14,
       "position": {
@@ -3043,16 +3054,42 @@
         {
           "time": "2026-12-01T06:00:00+00:00",
           "equity": 9729.7489
+        },
+        {
+          "time": "2026-12-01T07:00:00+00:00",
+          "equity": 9736.6105
         }
       ],
       "api": {
-        "requests": 79,
-        "reserved_usd": 0.80975,
-        "estimated_usd": 0.218843
+        "requests": 80,
+        "reserved_usd": 0.82,
+        "estimated_usd": 0.221837
       }
     }
   ],
   "decisions": [
+    {
+      "agent": "claude",
+      "timestamp": "2026-12-01T08:52:50+00:00",
+      "bar": "2026-12-01T07:00:00+00:00",
+      "action": "HOLD",
+      "status": "AI_RESPONSE",
+      "reason": "LONG position entered at 60512.1, currently at 60639 (profitable +0.21%). Recent price action shows consolidation near entry with strong volume spike on 2026-12-01T02:00. Stop at 5",
+      "stop_pct": 0.015,
+      "take_pct": 0.03,
+      "reference_price": 60639.0
+    },
+    {
+      "agent": "gpt",
+      "timestamp": "2026-12-01T08:52:50+00:00",
+      "bar": "2026-12-01T07:00:00+00:00",
+      "action": "LONG",
+      "status": "AI_RESPONSE",
+      "reason": "Short-term bullish breakout: consecutive higher highs/lows across recent hourly closes and a volume spike at 02:00; open LONG.",
+      "stop_pct": 0.01,
+      "take_pct": 0.02,
+      "reference_price": 60639.0
+    },
     {
       "agent": "claude",
       "timestamp": "2026-12-01T04:52:48+00:00",
