@@ -4,19 +4,19 @@
   "status": "RUNNING",
   "started_utc": "2026-11-15T17:52:22+00:00",
   "ends_utc": "2026-12-15T17:52:22+00:00",
-  "updated_utc": "2026-12-02T19:52:48+00:00",
+  "updated_utc": "2026-12-02T20:52:48+00:00",
   "market": {
     "symbol": "BTCUSD",
     "source": "kraken_futures:PF_XBTUSD",
-    "price": 59344.0,
-    "closed_bar": "2026-12-02T18:00:00+00:00"
+    "price": 59734.0,
+    "closed_bar": "2026-12-02T19:00:00+00:00"
   },
   "agents": [
     {
       "id": "gpt",
       "name": "GPT-5 mini",
-      "equity": 9976.63487,
-      "return_pct": -0.234,
+      "equity": 9949.49633,
+      "return_pct": -0.505,
       "halted": false,
       "closed_trades": 18,
       "position": {
@@ -1671,11 +1671,15 @@
         {
           "time": "2026-12-02T18:00:00+00:00",
           "equity": 9976.6349
+        },
+        {
+          "time": "2026-12-02T19:00:00+00:00",
+          "equity": 9949.4963
         }
       ],
       "api": {
-        "requests": 88,
-        "reserved_usd": 0.275,
+        "requests": 89,
+        "reserved_usd": 0.278125,
         "estimated_usd": 0.055876
       }
     },
@@ -3331,16 +3335,42 @@
         {
           "time": "2026-12-02T18:00:00+00:00",
           "equity": 9678.2625
+        },
+        {
+          "time": "2026-12-02T19:00:00+00:00",
+          "equity": 9678.2625
         }
       ],
       "api": {
-        "requests": 88,
-        "reserved_usd": 0.902,
-        "estimated_usd": 0.244351
+        "requests": 89,
+        "reserved_usd": 0.91225,
+        "estimated_usd": 0.247065
       }
     }
   ],
   "decisions": [
+    {
+      "agent": "claude",
+      "timestamp": "2026-12-02T20:52:48+00:00",
+      "bar": "2026-12-02T19:00:00+00:00",
+      "action": "HOLD",
+      "status": "AI_RESPONSE",
+      "reason": "Price consolidating around 59734 after declining from 60835. Recent trades show net losses. Volume elevated on downside (14h: 661.66). Waiting for clearer directional bias before e",
+      "stop_pct": 0.015,
+      "take_pct": 0.03,
+      "reference_price": 59734.0
+    },
+    {
+      "agent": "gpt",
+      "timestamp": "2026-12-02T20:52:48+00:00",
+      "bar": "2026-12-02T19:00:00+00:00",
+      "action": "HOLD",
+      "status": "API_ERROR",
+      "reason": "API error; fail closed",
+      "stop_pct": 0.015,
+      "take_pct": 0.03,
+      "reference_price": 59734.0
+    },
     {
       "agent": "claude",
       "timestamp": "2026-12-02T16:52:47+00:00",
