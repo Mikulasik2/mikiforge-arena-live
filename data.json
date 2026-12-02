@@ -4,12 +4,12 @@
   "status": "RUNNING",
   "started_utc": "2026-11-15T17:52:22+00:00",
   "ends_utc": "2026-12-15T17:52:22+00:00",
-  "updated_utc": "2026-12-02T11:52:47+00:00",
+  "updated_utc": "2026-12-02T12:52:48+00:00",
   "market": {
     "symbol": "BTCUSD",
     "source": "kraken_futures:PF_XBTUSD",
-    "price": 59575.0,
-    "closed_bar": "2026-12-02T10:00:00+00:00"
+    "price": 59964.0,
+    "closed_bar": "2026-12-02T11:00:00+00:00"
   },
   "agents": [
     {
@@ -1632,12 +1632,16 @@
         {
           "time": "2026-12-02T10:00:00+00:00",
           "equity": 9958.4575
+        },
+        {
+          "time": "2026-12-02T11:00:00+00:00",
+          "equity": 9958.4575
         }
       ],
       "api": {
-        "requests": 86,
-        "reserved_usd": 0.26875,
-        "estimated_usd": 0.052216
+        "requests": 87,
+        "reserved_usd": 0.271875,
+        "estimated_usd": 0.053972
       }
     },
     {
@@ -3260,16 +3264,42 @@
         {
           "time": "2026-12-02T10:00:00+00:00",
           "equity": 9678.2625
+        },
+        {
+          "time": "2026-12-02T11:00:00+00:00",
+          "equity": 9678.2625
         }
       ],
       "api": {
-        "requests": 86,
-        "reserved_usd": 0.8815,
-        "estimated_usd": 0.238738
+        "requests": 87,
+        "reserved_usd": 0.89175,
+        "estimated_usd": 0.241532
       }
     }
   ],
   "decisions": [
+    {
+      "agent": "claude",
+      "timestamp": "2026-12-02T12:52:48+00:00",
+      "bar": "2026-12-02T11:00:00+00:00",
+      "action": "HOLD",
+      "status": "AI_RESPONSE",
+      "reason": "Price oscillating in 59500-61500 range with no clear directional bias. Last 5 trades show net loss (-126.0 USDT). Recent bars show consolidation around 59700-60000 with mixed signa",
+      "stop_pct": 0.015,
+      "take_pct": 0.03,
+      "reference_price": 59964.0
+    },
+    {
+      "agent": "gpt",
+      "timestamp": "2026-12-02T12:52:48+00:00",
+      "bar": "2026-12-02T11:00:00+00:00",
+      "action": "HOLD",
+      "status": "AI_RESPONSE",
+      "reason": "Market is choppy with no clear trend after recent decline and a bounce; recent closed trades were losses—wait for confirmed breakout or trend.",
+      "stop_pct": 0.015,
+      "take_pct": 0.03,
+      "reference_price": 59964.0
+    },
     {
       "agent": "claude",
       "timestamp": "2026-12-02T09:52:47+00:00",
