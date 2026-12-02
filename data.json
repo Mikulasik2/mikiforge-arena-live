@@ -4,19 +4,19 @@
   "status": "RUNNING",
   "started_utc": "2026-11-15T17:52:22+00:00",
   "ends_utc": "2026-12-15T17:52:22+00:00",
-  "updated_utc": "2026-12-02T16:52:47+00:00",
+  "updated_utc": "2026-12-02T17:52:48+00:00",
   "market": {
     "symbol": "BTCUSD",
     "source": "kraken_futures:PF_XBTUSD",
-    "price": 59641.0,
-    "closed_bar": "2026-12-02T15:00:00+00:00"
+    "price": 59688.0,
+    "closed_bar": "2026-12-02T16:00:00+00:00"
   },
   "agents": [
     {
       "id": "gpt",
       "name": "GPT-5 mini",
-      "equity": 9955.552809,
-      "return_pct": -0.444,
+      "equity": 9952.697286,
+      "return_pct": -0.473,
       "halted": false,
       "closed_trades": 18,
       "position": {
@@ -1659,6 +1659,10 @@
         {
           "time": "2026-12-02T15:00:00+00:00",
           "equity": 9958.4575
+        },
+        {
+          "time": "2026-12-02T16:00:00+00:00",
+          "equity": 9952.6973
         }
       ],
       "api": {
@@ -3306,6 +3310,10 @@
         },
         {
           "time": "2026-12-02T15:00:00+00:00",
+          "equity": 9678.2625
+        },
+        {
+          "time": "2026-12-02T16:00:00+00:00",
           "equity": 9678.2625
         }
       ],
