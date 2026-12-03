@@ -4,22 +4,29 @@
   "status": "RUNNING",
   "started_utc": "2026-11-15T17:52:22+00:00",
   "ends_utc": "2026-12-15T17:52:22+00:00",
-  "updated_utc": "2026-12-03T15:52:49+00:00",
+  "updated_utc": "2026-12-03T16:52:49+00:00",
   "market": {
     "symbol": "BTCUSD",
     "source": "kraken_futures:PF_XBTUSD",
-    "price": 52728.0,
-    "closed_bar": "2026-12-03T14:00:00+00:00"
+    "price": 54604.0,
+    "closed_bar": "2026-12-03T15:00:00+00:00"
   },
   "agents": [
     {
       "id": "gpt",
       "name": "GPT-5 mini",
-      "equity": 10178.343685,
-      "return_pct": 1.783,
+      "equity": 10176.562581,
+      "return_pct": 1.766,
       "halted": false,
       "closed_trades": 20,
-      "position": null,
+      "position": {
+        "side": "LONG",
+        "entry": 54614.9208,
+        "stop": 53522.622384,
+        "take": 58984.114464,
+        "qty": 0.046591,
+        "opened_at": "2026-12-03T15:00:00+00:00"
+      },
       "curve": [
         {
           "time": "2026-11-15T16:00:00+00:00",
@@ -1744,12 +1751,16 @@
         {
           "time": "2026-12-03T14:00:00+00:00",
           "equity": 10178.3437
+        },
+        {
+          "time": "2026-12-03T15:00:00+00:00",
+          "equity": 10178.3437
         }
       ],
       "api": {
-        "requests": 93,
-        "reserved_usd": 0.290625,
-        "estimated_usd": 0.057816
+        "requests": 94,
+        "reserved_usd": 0.29375,
+        "estimated_usd": 0.059614
       }
     },
     {
@@ -3484,16 +3495,42 @@
         {
           "time": "2026-12-03T14:00:00+00:00",
           "equity": 9678.2625
+        },
+        {
+          "time": "2026-12-03T15:00:00+00:00",
+          "equity": 9678.2625
         }
       ],
       "api": {
-        "requests": 93,
-        "reserved_usd": 0.95325,
-        "estimated_usd": 0.25812
+        "requests": 94,
+        "reserved_usd": 0.9635,
+        "estimated_usd": 0.261062
       }
     }
   ],
   "decisions": [
+    {
+      "agent": "claude",
+      "timestamp": "2026-12-03T16:52:49+00:00",
+      "bar": "2026-12-03T15:00:00+00:00",
+      "action": "HOLD",
+      "status": "AI_RESPONSE",
+      "reason": "Major selloff from 59,793 to 52,728 (-11.9%) over 11 hours indicates strong downtrend with low confidence. Last 5 trades show net loss. Recent recovery to 54,604 lacks confirmation",
+      "stop_pct": 0.015,
+      "take_pct": 0.03,
+      "reference_price": 54604.0
+    },
+    {
+      "agent": "gpt",
+      "timestamp": "2026-12-03T16:52:49+00:00",
+      "bar": "2026-12-03T15:00:00+00:00",
+      "action": "LONG",
+      "status": "AI_RESPONSE",
+      "reason": "Strong bullish reversal: big green close after capitulation, higher lows and rising volume; favor long with defined risk/reward.",
+      "stop_pct": 0.02,
+      "take_pct": 0.08,
+      "reference_price": 54604.0
+    },
     {
       "agent": "claude",
       "timestamp": "2026-12-03T12:52:47+00:00",
