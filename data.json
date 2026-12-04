@@ -4,12 +4,12 @@
   "status": "RUNNING",
   "started_utc": "2026-11-15T17:52:22+00:00",
   "ends_utc": "2026-12-15T17:52:22+00:00",
-  "updated_utc": "2026-12-03T23:52:46+00:00",
+  "updated_utc": "2026-12-04T00:53:20+00:00",
   "market": {
     "symbol": "BTCUSD",
     "source": "kraken_futures:PF_XBTUSD",
-    "price": 53645.0,
-    "closed_bar": "2026-12-03T22:00:00+00:00"
+    "price": 52773.0,
+    "closed_bar": "2026-12-03T23:00:00+00:00"
   },
   "agents": [
     {
@@ -1776,11 +1776,15 @@
         {
           "time": "2026-12-03T22:00:00+00:00",
           "equity": 10124.1799
+        },
+        {
+          "time": "2026-12-03T23:00:00+00:00",
+          "equity": 10124.1799
         }
       ],
       "api": {
-        "requests": 95,
-        "reserved_usd": 0.296875,
+        "requests": 96,
+        "reserved_usd": 0.3,
         "estimated_usd": 0.059614
       }
     },
@@ -3548,16 +3552,42 @@
         {
           "time": "2026-12-03T22:00:00+00:00",
           "equity": 9678.2625
+        },
+        {
+          "time": "2026-12-03T23:00:00+00:00",
+          "equity": 9678.2625
         }
       ],
       "api": {
-        "requests": 95,
-        "reserved_usd": 0.97375,
-        "estimated_usd": 0.263866
+        "requests": 96,
+        "reserved_usd": 0.984,
+        "estimated_usd": 0.266622
       }
     }
   ],
   "decisions": [
+    {
+      "agent": "claude",
+      "timestamp": "2026-12-04T00:53:20+00:00",
+      "bar": "2026-12-03T23:00:00+00:00",
+      "action": "HOLD",
+      "status": "AI_RESPONSE",
+      "reason": "Severe downtrend from 59,964 to 52,773 (11.9% drop). Price shows weak recovery attempts but remains in lower range. Last 5 trades mostly losing. High volatility and uncertainty war",
+      "stop_pct": 0.015,
+      "take_pct": 0.03,
+      "reference_price": 52773.0
+    },
+    {
+      "agent": "gpt",
+      "timestamp": "2026-12-04T00:53:20+00:00",
+      "bar": "2026-12-03T23:00:00+00:00",
+      "action": "HOLD",
+      "status": "API_ERROR",
+      "reason": "API error; fail closed",
+      "stop_pct": 0.015,
+      "take_pct": 0.03,
+      "reference_price": 52773.0
+    },
     {
       "agent": "claude",
       "timestamp": "2026-12-03T20:52:47+00:00",
