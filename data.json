@@ -4,22 +4,29 @@
   "status": "RUNNING",
   "started_utc": "2026-11-15T17:52:22+00:00",
   "ends_utc": "2026-12-15T17:52:22+00:00",
-  "updated_utc": "2026-12-04T19:52:47+00:00",
+  "updated_utc": "2026-12-04T20:52:47+00:00",
   "market": {
     "symbol": "BTCUSD",
     "source": "kraken_futures:PF_XBTUSD",
-    "price": 48928.0,
-    "closed_bar": "2026-12-04T18:00:00+00:00"
+    "price": 48714.0,
+    "closed_bar": "2026-12-04T19:00:00+00:00"
   },
   "agents": [
     {
       "id": "gpt",
       "name": "GPT-5 mini",
-      "equity": 10168.425538,
-      "return_pct": 1.684,
+      "equity": 10167.239159,
+      "return_pct": 1.672,
       "halted": false,
       "closed_trades": 23,
-      "position": null,
+      "position": {
+        "side": "SHORT",
+        "entry": 48704.2572,
+        "stop": 50165.384916,
+        "take": 44807.916624,
+        "qty": 0.034796,
+        "opened_at": "2026-12-04T19:00:00+00:00"
+      },
       "curve": [
         {
           "time": "2026-11-15T16:00:00+00:00",
@@ -1856,12 +1863,16 @@
         {
           "time": "2026-12-04T18:00:00+00:00",
           "equity": 10168.4255
+        },
+        {
+          "time": "2026-12-04T19:00:00+00:00",
+          "equity": 10168.4255
         }
       ],
       "api": {
-        "requests": 100,
-        "reserved_usd": 0.3125,
-        "estimated_usd": 0.062763
+        "requests": 101,
+        "reserved_usd": 0.315625,
+        "estimated_usd": 0.064325
       }
     },
     {
@@ -3708,16 +3719,42 @@
         {
           "time": "2026-12-04T18:00:00+00:00",
           "equity": 9678.2625
+        },
+        {
+          "time": "2026-12-04T19:00:00+00:00",
+          "equity": 9678.2625
         }
       ],
       "api": {
-        "requests": 100,
-        "reserved_usd": 1.025,
-        "estimated_usd": 0.277763
+        "requests": 101,
+        "reserved_usd": 1.03525,
+        "estimated_usd": 0.280575
       }
     }
   ],
   "decisions": [
+    {
+      "agent": "claude",
+      "timestamp": "2026-12-04T20:52:47+00:00",
+      "bar": "2026-12-04T19:00:00+00:00",
+      "action": "HOLD",
+      "status": "AI_RESPONSE",
+      "reason": "Price crashed from 56084 to 48714 (-13.1%). Strong downtrend with lower lows and closes. Last 5 trades: -126.99 PnL (net negative). Momentum bearish. Wait for reversal signal or su",
+      "stop_pct": 0.015,
+      "take_pct": 0.03,
+      "reference_price": 48714.0
+    },
+    {
+      "agent": "gpt",
+      "timestamp": "2026-12-04T20:52:47+00:00",
+      "bar": "2026-12-04T19:00:00+00:00",
+      "action": "SHORT",
+      "status": "AI_RESPONSE",
+      "reason": "Consecutive hourly lower closes with a heavy-volume sell-off and breakdown below $50k; bias is bearish on the closed hourly bars.",
+      "stop_pct": 0.03,
+      "take_pct": 0.08,
+      "reference_price": 48714.0
+    },
     {
       "agent": "claude",
       "timestamp": "2026-12-04T16:52:47+00:00",
