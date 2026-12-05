@@ -4,22 +4,29 @@
   "status": "RUNNING",
   "started_utc": "2026-11-15T17:52:22+00:00",
   "ends_utc": "2026-12-15T17:52:22+00:00",
-  "updated_utc": "2026-12-05T15:52:46+00:00",
+  "updated_utc": "2026-12-05T16:52:47+00:00",
   "market": {
     "symbol": "BTCUSD",
     "source": "kraken_futures:PF_XBTUSD",
-    "price": 42901.0,
-    "closed_bar": "2026-12-05T14:00:00+00:00"
+    "price": 42218.0,
+    "closed_bar": "2026-12-05T15:00:00+00:00"
   },
   "agents": [
     {
       "id": "gpt",
       "name": "GPT-5 mini",
-      "equity": 10505.67187,
-      "return_pct": 5.057,
+      "equity": 10503.833275,
+      "return_pct": 5.038,
       "halted": false,
       "closed_trades": 25,
-      "position": null,
+      "position": {
+        "side": "SHORT",
+        "entry": 42209.5564,
+        "stop": 43053.747528,
+        "take": 38832.791888,
+        "qty": 0.062223,
+        "opened_at": "2026-12-05T15:00:00+00:00"
+      },
       "curve": [
         {
           "time": "2026-11-15T16:00:00+00:00",
@@ -1936,12 +1943,16 @@
         {
           "time": "2026-12-05T14:00:00+00:00",
           "equity": 10505.6719
+        },
+        {
+          "time": "2026-12-05T15:00:00+00:00",
+          "equity": 10505.6719
         }
       ],
       "api": {
-        "requests": 105,
-        "reserved_usd": 0.328125,
-        "estimated_usd": 0.066189
+        "requests": 106,
+        "reserved_usd": 0.33125,
+        "estimated_usd": 0.067851
       }
     },
     {
@@ -3868,16 +3879,42 @@
         {
           "time": "2026-12-05T14:00:00+00:00",
           "equity": 9678.2625
+        },
+        {
+          "time": "2026-12-05T15:00:00+00:00",
+          "equity": 9678.2625
         }
       ],
       "api": {
-        "requests": 105,
-        "reserved_usd": 1.07625,
-        "estimated_usd": 0.291895
+        "requests": 106,
+        "reserved_usd": 1.0865,
+        "estimated_usd": 0.294673
       }
     }
   ],
   "decisions": [
+    {
+      "agent": "claude",
+      "timestamp": "2026-12-05T16:52:47+00:00",
+      "bar": "2026-12-05T15:00:00+00:00",
+      "action": "HOLD",
+      "status": "AI_RESPONSE",
+      "reason": "BTC in severe downtrend after -18.8% drop from 51960 to 42218. Price has stabilized near 42k but shows weakness. Last 5 trades mostly losses indicate challenging conditions. Wait f",
+      "stop_pct": 0.015,
+      "take_pct": 0.03,
+      "reference_price": 42218.0
+    },
+    {
+      "agent": "gpt",
+      "timestamp": "2026-12-05T16:52:47+00:00",
+      "bar": "2026-12-05T15:00:00+00:00",
+      "action": "SHORT",
+      "status": "AI_RESPONSE",
+      "reason": "Price shows a clear downtrend with successive lower lows and large selling-volume spikes; recent bounce stalled at resistance, favor short continuation.",
+      "stop_pct": 0.02,
+      "take_pct": 0.08,
+      "reference_price": 42218.0
+    },
     {
       "agent": "claude",
       "timestamp": "2026-12-05T12:52:01+00:00",
