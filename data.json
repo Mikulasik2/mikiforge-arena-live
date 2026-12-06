@@ -4,12 +4,12 @@
   "status": "RUNNING",
   "started_utc": "2026-11-15T17:52:22+00:00",
   "ends_utc": "2026-12-15T17:52:22+00:00",
-  "updated_utc": "2026-12-05T23:52:46+00:00",
+  "updated_utc": "2026-12-06T00:52:46+00:00",
   "market": {
     "symbol": "BTCUSD",
     "source": "kraken_futures:PF_XBTUSD",
-    "price": 42838.0,
-    "closed_bar": "2026-12-05T22:00:00+00:00"
+    "price": 43033.0,
+    "closed_bar": "2026-12-05T23:00:00+00:00"
   },
   "agents": [
     {
@@ -1968,12 +1968,16 @@
         {
           "time": "2026-12-05T22:00:00+00:00",
           "equity": 10450.2175
+        },
+        {
+          "time": "2026-12-05T23:00:00+00:00",
+          "equity": 10450.2175
         }
       ],
       "api": {
-        "requests": 107,
-        "reserved_usd": 0.334375,
-        "estimated_usd": 0.067851
+        "requests": 108,
+        "reserved_usd": 0.3375,
+        "estimated_usd": 0.069392
       }
     },
     {
@@ -3932,16 +3936,42 @@
         {
           "time": "2026-12-05T22:00:00+00:00",
           "equity": 9678.2625
+        },
+        {
+          "time": "2026-12-05T23:00:00+00:00",
+          "equity": 9678.2625
         }
       ],
       "api": {
-        "requests": 107,
-        "reserved_usd": 1.09675,
-        "estimated_usd": 0.297481
+        "requests": 108,
+        "reserved_usd": 1.107,
+        "estimated_usd": 0.300287
       }
     }
   ],
   "decisions": [
+    {
+      "agent": "claude",
+      "timestamp": "2026-12-06T00:52:46+00:00",
+      "bar": "2026-12-05T23:00:00+00:00",
+      "action": "HOLD",
+      "status": "AI_RESPONSE",
+      "reason": "Price crashed from 51907 to 43033 (-17.1%). Recent volatility extreme with whipsaws. Last 5 trades show -126.0 net loss. Market structure unclear after severe selloff. Wait for sta",
+      "stop_pct": 0.015,
+      "take_pct": 0.03,
+      "reference_price": 43033.0
+    },
+    {
+      "agent": "gpt",
+      "timestamp": "2026-12-06T00:52:46+00:00",
+      "bar": "2026-12-05T23:00:00+00:00",
+      "action": "HOLD",
+      "status": "AI_RESPONSE",
+      "reason": "Choppy recovery after a large sell-off; hourly closes show no clear sustained trend—wait for a confirmed breakout or reversal on closed bars.",
+      "stop_pct": 0.015,
+      "take_pct": 0.03,
+      "reference_price": 43033.0
+    },
     {
       "agent": "claude",
       "timestamp": "2026-12-05T20:52:47+00:00",
