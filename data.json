@@ -4,29 +4,22 @@
   "status": "RUNNING",
   "started_utc": "2026-11-15T17:52:22+00:00",
   "ends_utc": "2026-12-15T17:52:22+00:00",
-  "updated_utc": "2026-12-06T22:52:47+00:00",
+  "updated_utc": "2026-12-06T23:52:46+00:00",
   "market": {
     "symbol": "BTCUSD",
     "source": "kraken_futures:PF_XBTUSD",
-    "price": 46487.0,
-    "closed_bar": "2026-12-06T21:00:00+00:00"
+    "price": 45773.0,
+    "closed_bar": "2026-12-06T22:00:00+00:00"
   },
   "agents": [
     {
       "id": "gpt",
       "name": "GPT-5 mini",
-      "equity": 10600.053552,
-      "return_pct": 6.001,
+      "equity": 10538.156763,
+      "return_pct": 5.382,
       "halted": false,
-      "closed_trades": 28,
-      "position": {
-        "side": "LONG",
-        "entry": 46378.2738,
-        "stop": 45543.464872,
-        "take": 49160.970228,
-        "qty": 0.063457,
-        "opened_at": "2026-12-06T15:00:00+00:00"
-      },
+      "closed_trades": 29,
+      "position": null,
       "curve": [
         {
           "time": "2026-11-15T16:00:00+00:00",
@@ -2067,6 +2060,10 @@
         {
           "time": "2026-12-06T21:00:00+00:00",
           "equity": 10600.0536
+        },
+        {
+          "time": "2026-12-06T22:00:00+00:00",
+          "equity": 10538.1568
         }
       ],
       "api": {
@@ -2078,8 +2075,8 @@
     {
       "id": "claude",
       "name": "Claude Haiku 4.5",
-      "equity": 9806.764892,
-      "return_pct": -1.932,
+      "equity": 9776.579828,
+      "return_pct": -2.234,
       "halted": false,
       "closed_trades": 16,
       "position": {
@@ -4130,6 +4127,10 @@
         {
           "time": "2026-12-06T21:00:00+00:00",
           "equity": 9806.7648
+        },
+        {
+          "time": "2026-12-06T22:00:00+00:00",
+          "equity": 9776.5801
         }
       ],
       "api": {
@@ -6628,6 +6629,16 @@
     }
   ],
   "trades": [
+    {
+      "agent": "gpt",
+      "side": "LONG",
+      "open_time": "2026-12-06T15:00:00+00:00",
+      "close_time": "2026-12-06T22:00:00+00:00",
+      "entry": 46378.2738,
+      "exit": 45534.356179,
+      "net_pnl": -56.468868,
+      "reason": "STOP"
+    },
     {
       "agent": "gpt",
       "side": "LONG",
