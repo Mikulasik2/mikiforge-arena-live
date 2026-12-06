@@ -4,22 +4,29 @@
   "status": "RUNNING",
   "started_utc": "2026-11-15T17:52:22+00:00",
   "ends_utc": "2026-12-15T17:52:22+00:00",
-  "updated_utc": "2026-12-06T07:52:47+00:00",
+  "updated_utc": "2026-12-06T08:52:46+00:00",
   "market": {
     "symbol": "BTCUSD",
     "source": "kraken_futures:PF_XBTUSD",
-    "price": 43578.0,
-    "closed_bar": "2026-12-06T06:00:00+00:00"
+    "price": 43965.0,
+    "closed_bar": "2026-12-06T07:00:00+00:00"
   },
   "agents": [
     {
       "id": "gpt",
       "name": "GPT-5 mini",
-      "equity": 10391.733341,
-      "return_pct": 3.917,
+      "equity": 10389.308743,
+      "return_pct": 3.893,
       "halted": false,
       "closed_trades": 27,
-      "position": null,
+      "position": {
+        "side": "LONG",
+        "entry": 43973.793,
+        "stop": 43314.186105,
+        "take": 46612.22058,
+        "qty": 0.078772,
+        "opened_at": "2026-12-06T07:00:00+00:00"
+      },
       "curve": [
         {
           "time": "2026-11-15T16:00:00+00:00",
@@ -2000,12 +2007,16 @@
         {
           "time": "2026-12-06T06:00:00+00:00",
           "equity": 10391.7333
+        },
+        {
+          "time": "2026-12-06T07:00:00+00:00",
+          "equity": 10391.7333
         }
       ],
       "api": {
-        "requests": 109,
-        "reserved_usd": 0.340625,
-        "estimated_usd": 0.071087
+        "requests": 110,
+        "reserved_usd": 0.34375,
+        "estimated_usd": 0.073006
       }
     },
     {
@@ -3996,16 +4007,42 @@
         {
           "time": "2026-12-06T06:00:00+00:00",
           "equity": 9678.2625
+        },
+        {
+          "time": "2026-12-06T07:00:00+00:00",
+          "equity": 9678.2625
         }
       ],
       "api": {
-        "requests": 109,
-        "reserved_usd": 1.11725,
-        "estimated_usd": 0.303086
+        "requests": 110,
+        "reserved_usd": 1.1275,
+        "estimated_usd": 0.305903
       }
     }
   ],
   "decisions": [
+    {
+      "agent": "claude",
+      "timestamp": "2026-12-06T08:52:46+00:00",
+      "bar": "2026-12-06T07:00:00+00:00",
+      "action": "HOLD",
+      "status": "AI_RESPONSE",
+      "reason": "Price consolidating around 43,900-44,000 after violent 13% selloff from 48,700. Recent bars show weak recovery with low volume. Last 5 trades show 4 losses. Waiting for clearer dir",
+      "stop_pct": 0.015,
+      "take_pct": 0.03,
+      "reference_price": 43965.0
+    },
+    {
+      "agent": "gpt",
+      "timestamp": "2026-12-06T08:52:46+00:00",
+      "bar": "2026-12-06T07:00:00+00:00",
+      "action": "LONG",
+      "status": "AI_RESPONSE",
+      "reason": "Rebound from ~43k support with the last closed hour showing higher volume and bullish momentum; short-term breakout favored.",
+      "stop_pct": 0.015,
+      "take_pct": 0.06,
+      "reference_price": 43965.0
+    },
     {
       "agent": "claude",
       "timestamp": "2026-12-06T04:52:47+00:00",
