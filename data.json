@@ -4,29 +4,22 @@
   "status": "RUNNING",
   "started_utc": "2026-11-15T17:52:22+00:00",
   "ends_utc": "2026-12-15T17:52:22+00:00",
-  "updated_utc": "2026-12-06T12:52:51+00:00",
+  "updated_utc": "2026-12-06T13:52:53+00:00",
   "market": {
     "symbol": "BTCUSD",
     "source": "kraken_futures:PF_XBTUSD",
-    "price": 44939.0,
-    "closed_bar": "2026-12-06T11:00:00+00:00"
+    "price": 46443.0,
+    "closed_bar": "2026-12-06T12:00:00+00:00"
   },
   "agents": [
     {
       "id": "gpt",
       "name": "GPT-5 mini",
-      "equity": 10465.686349,
-      "return_pct": 4.657,
+      "equity": 10594.919875,
+      "return_pct": 5.949,
       "halted": false,
-      "closed_trades": 27,
-      "position": {
-        "side": "LONG",
-        "entry": 43973.793,
-        "stop": 43314.186105,
-        "take": 46612.22058,
-        "qty": 0.078772,
-        "opened_at": "2026-12-06T07:00:00+00:00"
-      },
+      "closed_trades": 28,
+      "position": null,
       "curve": [
         {
           "time": "2026-11-15T16:00:00+00:00",
@@ -2027,6 +2020,10 @@
         {
           "time": "2026-12-06T11:00:00+00:00",
           "equity": 10465.6865
+        },
+        {
+          "time": "2026-12-06T12:00:00+00:00",
+          "equity": 10594.9199
         }
       ],
       "api": {
@@ -2038,18 +2035,11 @@
     {
       "id": "claude",
       "name": "Claude Haiku 4.5",
-      "equity": 9676.004411,
-      "return_pct": -3.24,
+      "equity": 9803.344746,
+      "return_pct": -1.967,
       "halted": false,
-      "closed_trades": 15,
-      "position": {
-        "side": "LONG",
-        "entry": 44947.9878,
-        "stop": 44273.767983,
-        "take": 46745.907312,
-        "qty": 0.071774,
-        "opened_at": "2026-12-06T11:00:00+00:00"
-      },
+      "closed_trades": 16,
+      "position": null,
       "curve": [
         {
           "time": "2026-11-15T16:00:00+00:00",
@@ -4050,6 +4040,10 @@
         {
           "time": "2026-12-06T11:00:00+00:00",
           "equity": 9678.2625
+        },
+        {
+          "time": "2026-12-06T12:00:00+00:00",
+          "equity": 9803.3447
         }
       ],
       "api": {
@@ -6504,6 +6498,26 @@
     }
   ],
   "trades": [
+    {
+      "agent": "gpt",
+      "side": "LONG",
+      "open_time": "2026-12-06T07:00:00+00:00",
+      "close_time": "2026-12-06T12:00:00+00:00",
+      "entry": 43973.793,
+      "exit": 46602.898136,
+      "net_pnl": 203.532856,
+      "reason": "TAKE"
+    },
+    {
+      "agent": "claude",
+      "side": "LONG",
+      "open_time": "2026-12-06T11:00:00+00:00",
+      "close_time": "2026-12-06T12:00:00+00:00",
+      "entry": 44947.9878,
+      "exit": 46736.558131,
+      "net_pnl": 125.082201,
+      "reason": "TAKE"
+    },
     {
       "agent": "gpt",
       "side": "LONG",
