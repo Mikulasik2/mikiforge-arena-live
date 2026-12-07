@@ -4,19 +4,19 @@
   "status": "RUNNING",
   "started_utc": "2026-11-15T17:52:22+00:00",
   "ends_utc": "2026-12-15T17:52:22+00:00",
-  "updated_utc": "2026-12-07T19:52:49+00:00",
+  "updated_utc": "2026-12-07T20:52:47+00:00",
   "market": {
     "symbol": "BTCUSD",
     "source": "kraken_futures:PF_XBTUSD",
-    "price": 47446.0,
-    "closed_bar": "2026-12-07T18:00:00+00:00"
+    "price": 47635.0,
+    "closed_bar": "2026-12-07T19:00:00+00:00"
   },
   "agents": [
     {
       "id": "gpt",
       "name": "GPT-5 mini",
-      "equity": 10549.034098,
-      "return_pct": 5.49,
+      "equity": 10557.478996,
+      "return_pct": 5.575,
       "halted": false,
       "closed_trades": 29,
       "position": {
@@ -2151,19 +2151,23 @@
         {
           "time": "2026-12-07T18:00:00+00:00",
           "equity": 10549.0341
+        },
+        {
+          "time": "2026-12-07T19:00:00+00:00",
+          "equity": 10557.4791
         }
       ],
       "api": {
-        "requests": 118,
-        "reserved_usd": 0.36875,
+        "requests": 119,
+        "reserved_usd": 0.371875,
         "estimated_usd": 0.076881
       }
     },
     {
       "id": "claude",
       "name": "Claude Haiku 4.5",
-      "equity": 9846.707986,
-      "return_pct": -1.533,
+      "equity": 9854.69815,
+      "return_pct": -1.453,
       "halted": false,
       "closed_trades": 16,
       "position": {
@@ -4298,16 +4302,42 @@
         {
           "time": "2026-12-07T18:00:00+00:00",
           "equity": 9846.7075
+        },
+        {
+          "time": "2026-12-07T19:00:00+00:00",
+          "equity": 9854.6976
         }
       ],
       "api": {
-        "requests": 118,
-        "reserved_usd": 1.2095,
-        "estimated_usd": 0.328465
+        "requests": 119,
+        "reserved_usd": 1.21975,
+        "estimated_usd": 0.331337
       }
     }
   ],
   "decisions": [
+    {
+      "agent": "claude",
+      "timestamp": "2026-12-07T20:52:47+00:00",
+      "bar": "2026-12-07T19:00:00+00:00",
+      "action": "HOLD",
+      "status": "AI_RESPONSE",
+      "reason": "Long position profitable with BTC at 47635, well above entry 46378. Recent price action shows consolidation after spike to 48552. Stop at 45219 provides 2.3% protection. Take profi",
+      "stop_pct": 0.015,
+      "take_pct": 0.03,
+      "reference_price": 47635.0
+    },
+    {
+      "agent": "gpt",
+      "timestamp": "2026-12-07T20:52:47+00:00",
+      "bar": "2026-12-07T19:00:00+00:00",
+      "action": "HOLD",
+      "status": "API_ERROR",
+      "reason": "API error; fail closed",
+      "stop_pct": 0.015,
+      "take_pct": 0.03,
+      "reference_price": 47635.0
+    },
     {
       "agent": "claude",
       "timestamp": "2026-12-07T17:52:49+00:00",
