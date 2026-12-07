@@ -4,19 +4,19 @@
   "status": "RUNNING",
   "started_utc": "2026-11-15T17:52:22+00:00",
   "ends_utc": "2026-12-15T17:52:22+00:00",
-  "updated_utc": "2026-12-07T10:52:47+00:00",
+  "updated_utc": "2026-12-07T11:52:47+00:00",
   "market": {
     "symbol": "BTCUSD",
     "source": "kraken_futures:PF_XBTUSD",
-    "price": 48059.0,
-    "closed_bar": "2026-12-07T09:00:00+00:00"
+    "price": 47580.0,
+    "closed_bar": "2026-12-07T10:00:00+00:00"
   },
   "agents": [
     {
       "id": "gpt",
       "name": "GPT-5 mini",
-      "equity": 10576.636847,
-      "return_pct": 5.766,
+      "equity": 10555.234169,
+      "return_pct": 5.552,
       "halted": false,
       "closed_trades": 29,
       "position": {
@@ -2115,6 +2115,10 @@
         {
           "time": "2026-12-07T09:00:00+00:00",
           "equity": 10576.637
+        },
+        {
+          "time": "2026-12-07T10:00:00+00:00",
+          "equity": 10555.2342
         }
       ],
       "api": {
@@ -2126,8 +2130,8 @@
     {
       "id": "claude",
       "name": "Claude Haiku 4.5",
-      "equity": 9872.824402,
-      "return_pct": -1.272,
+      "equity": 9852.574198,
+      "return_pct": -1.474,
       "halted": false,
       "closed_trades": 16,
       "position": {
@@ -4226,6 +4230,10 @@
         {
           "time": "2026-12-07T09:00:00+00:00",
           "equity": 9872.8237
+        },
+        {
+          "time": "2026-12-07T10:00:00+00:00",
+          "equity": 9852.5737
         }
       ],
       "api": {
