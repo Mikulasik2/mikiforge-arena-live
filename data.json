@@ -4,12 +4,12 @@
   "status": "RUNNING",
   "started_utc": "2026-11-15T17:52:22+00:00",
   "ends_utc": "2026-12-15T17:52:22+00:00",
-  "updated_utc": "2026-12-07T00:52:54+00:00",
+  "updated_utc": "2026-12-07T01:30:11+00:00",
   "market": {
     "symbol": "BTCUSD",
     "source": "kraken_futures:PF_XBTUSD",
-    "price": 46386.0,
-    "closed_bar": "2026-12-06T23:00:00+00:00"
+    "price": 46149.0,
+    "closed_bar": "2026-12-07T00:00:00+00:00"
   },
   "agents": [
     {
@@ -2068,6 +2068,10 @@
         {
           "time": "2026-12-06T23:00:00+00:00",
           "equity": 10538.1568
+        },
+        {
+          "time": "2026-12-07T00:00:00+00:00",
+          "equity": 10538.1568
         }
       ],
       "api": {
@@ -2079,8 +2083,8 @@
     {
       "id": "claude",
       "name": "Claude Haiku 4.5",
-      "equity": 9802.495016,
-      "return_pct": -1.975,
+      "equity": 9792.279505,
+      "return_pct": -2.077,
       "halted": false,
       "closed_trades": 16,
       "position": {
@@ -4139,6 +4143,10 @@
         {
           "time": "2026-12-06T23:00:00+00:00",
           "equity": 9802.495
+        },
+        {
+          "time": "2026-12-07T00:00:00+00:00",
+          "equity": 9792.2796
         }
       ],
       "api": {
