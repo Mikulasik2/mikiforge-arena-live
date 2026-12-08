@@ -4,19 +4,19 @@
   "status": "RUNNING",
   "started_utc": "2026-11-15T17:52:22+00:00",
   "ends_utc": "2026-12-15T17:52:22+00:00",
-  "updated_utc": "2026-12-07T23:52:48+00:00",
+  "updated_utc": "2026-12-08T00:05:40+00:00",
   "market": {
     "symbol": "BTCUSD",
     "source": "kraken_futures:PF_XBTUSD",
-    "price": 47665.0,
-    "closed_bar": "2026-12-07T22:00:00+00:00"
+    "price": 47397.0,
+    "closed_bar": "2026-12-07T23:00:00+00:00"
   },
   "agents": [
     {
       "id": "gpt",
       "name": "GPT-5 mini",
-      "equity": 10558.819456,
-      "return_pct": 5.588,
+      "equity": 10546.84468,
+      "return_pct": 5.468,
       "halted": false,
       "closed_trades": 29,
       "position": {
@@ -2167,19 +2167,23 @@
         {
           "time": "2026-12-07T22:00:00+00:00",
           "equity": 10558.8195
+        },
+        {
+          "time": "2026-12-07T23:00:00+00:00",
+          "equity": 10546.8447
         }
       ],
       "api": {
-        "requests": 119,
-        "reserved_usd": 0.371875,
+        "requests": 120,
+        "reserved_usd": 0.375,
         "estimated_usd": 0.076881
       }
     },
     {
       "id": "claude",
       "name": "Claude Haiku 4.5",
-      "equity": 9855.96643,
-      "return_pct": -1.44,
+      "equity": 9844.636462,
+      "return_pct": -1.554,
       "halted": false,
       "closed_trades": 16,
       "position": {
@@ -4330,16 +4334,42 @@
         {
           "time": "2026-12-07T22:00:00+00:00",
           "equity": 9855.9659
+        },
+        {
+          "time": "2026-12-07T23:00:00+00:00",
+          "equity": 9844.636
         }
       ],
       "api": {
-        "requests": 119,
-        "reserved_usd": 1.21975,
-        "estimated_usd": 0.331337
+        "requests": 120,
+        "reserved_usd": 1.23,
+        "estimated_usd": 0.334219
       }
     }
   ],
   "decisions": [
+    {
+      "agent": "claude",
+      "timestamp": "2026-12-08T00:05:40+00:00",
+      "bar": "2026-12-07T23:00:00+00:00",
+      "action": "HOLD",
+      "status": "AI_RESPONSE",
+      "reason": "LONG position entered at 46378.27 is in profit (current 47397). Price oscillating near take profit level (50088.54). Recent bars show consolidation around 47600-47800 range. Stop (",
+      "stop_pct": 0.015,
+      "take_pct": 0.03,
+      "reference_price": 47397.0
+    },
+    {
+      "agent": "gpt",
+      "timestamp": "2026-12-08T00:05:40+00:00",
+      "bar": "2026-12-07T23:00:00+00:00",
+      "action": "HOLD",
+      "status": "API_ERROR",
+      "reason": "API error; fail closed",
+      "stop_pct": 0.015,
+      "take_pct": 0.03,
+      "reference_price": 47397.0
+    },
     {
       "agent": "claude",
       "timestamp": "2026-12-07T20:52:47+00:00",
