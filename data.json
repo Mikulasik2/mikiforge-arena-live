@@ -4,29 +4,22 @@
   "status": "RUNNING",
   "started_utc": "2026-11-15T17:52:22+00:00",
   "ends_utc": "2026-12-15T17:52:22+00:00",
-  "updated_utc": "2026-12-09T16:52:49+00:00",
+  "updated_utc": "2026-12-09T17:52:48+00:00",
   "market": {
     "symbol": "BTCUSD",
     "source": "kraken_futures:PF_XBTUSD",
-    "price": 50550.0,
-    "closed_bar": "2026-12-09T15:00:00+00:00"
+    "price": 50662.0,
+    "closed_bar": "2026-12-09T16:00:00+00:00"
   },
   "agents": [
     {
       "id": "gpt",
       "name": "GPT-5 mini",
-      "equity": 10686.668783,
-      "return_pct": 6.867,
+      "equity": 10702.409742,
+      "return_pct": 7.024,
       "halted": false,
-      "closed_trades": 29,
-      "position": {
-        "side": "LONG",
-        "entry": 47169.432,
-        "stop": 45990.1962,
-        "take": 50942.98656,
-        "qty": 0.044682,
-        "opened_at": "2026-12-07T03:00:00+00:00"
-      },
+      "closed_trades": 30,
+      "position": null,
       "curve": [
         {
           "time": "2026-11-15T16:00:00+00:00",
@@ -2331,6 +2324,10 @@
         {
           "time": "2026-12-09T15:00:00+00:00",
           "equity": 10686.6693
+        },
+        {
+          "time": "2026-12-09T16:00:00+00:00",
+          "equity": 10702.4097
         }
       ],
       "api": {
@@ -2342,8 +2339,8 @@
     {
       "id": "claude",
       "name": "Claude Haiku 4.5",
-      "equity": 9952.05719,
-      "return_pct": -0.479,
+      "equity": 9959.296723,
+      "return_pct": -0.407,
       "halted": false,
       "closed_trades": 17,
       "position": {
@@ -4658,6 +4655,10 @@
         {
           "time": "2026-12-09T15:00:00+00:00",
           "equity": 9952.0583
+        },
+        {
+          "time": "2026-12-09T16:00:00+00:00",
+          "equity": 9959.2979
         }
       ],
       "api": {
@@ -7530,6 +7531,16 @@
     }
   ],
   "trades": [
+    {
+      "agent": "gpt",
+      "side": "LONG",
+      "open_time": "2026-12-07T03:00:00+00:00",
+      "close_time": "2026-12-09T16:00:00+00:00",
+      "entry": 47169.432,
+      "exit": 50932.797963,
+      "net_pnl": 165.963551,
+      "reason": "TAKE"
+    },
     {
       "agent": "claude",
       "side": "LONG",
