@@ -4,19 +4,19 @@
   "status": "RUNNING",
   "started_utc": "2026-11-15T17:52:22+00:00",
   "ends_utc": "2026-12-15T17:52:22+00:00",
-  "updated_utc": "2026-12-13T15:52:47+00:00",
+  "updated_utc": "2026-12-13T16:52:48+00:00",
   "market": {
     "symbol": "BTCUSD",
     "source": "kraken_futures:PF_XBTUSD",
-    "price": 47937.0,
-    "closed_bar": "2026-12-13T14:00:00+00:00"
+    "price": 47821.0,
+    "closed_bar": "2026-12-13T15:00:00+00:00"
   },
   "agents": [
     {
       "id": "gpt",
       "name": "GPT-5 mini",
-      "equity": 10674.383896,
-      "return_pct": 6.744,
+      "equity": 10680.757052,
+      "return_pct": 6.808,
       "halted": false,
       "closed_trades": 31,
       "position": {
@@ -2711,11 +2711,15 @@
         {
           "time": "2026-12-13T14:00:00+00:00",
           "equity": 10674.3839
+        },
+        {
+          "time": "2026-12-13T15:00:00+00:00",
+          "equity": 10680.7571
         }
       ],
       "api": {
-        "requests": 153,
-        "reserved_usd": 0.478125,
+        "requests": 154,
+        "reserved_usd": 0.48125,
         "estimated_usd": 0.080241
       }
     },
@@ -5411,16 +5415,42 @@
         {
           "time": "2026-12-13T14:00:00+00:00",
           "equity": 9852.2392
+        },
+        {
+          "time": "2026-12-13T15:00:00+00:00",
+          "equity": 9852.2392
         }
       ],
       "api": {
-        "requests": 153,
-        "reserved_usd": 1.56825,
+        "requests": 154,
+        "reserved_usd": 1.5785,
         "estimated_usd": 0.378521
       }
     }
   ],
   "decisions": [
+    {
+      "agent": "claude",
+      "timestamp": "2026-12-13T16:52:48+00:00",
+      "bar": "2026-12-13T15:00:00+00:00",
+      "action": "HOLD",
+      "status": "API_ERROR",
+      "reason": "API error; fail closed",
+      "stop_pct": 0.015,
+      "take_pct": 0.03,
+      "reference_price": 47821.0
+    },
+    {
+      "agent": "gpt",
+      "timestamp": "2026-12-13T16:52:48+00:00",
+      "bar": "2026-12-13T15:00:00+00:00",
+      "action": "HOLD",
+      "status": "API_ERROR",
+      "reason": "API error; fail closed",
+      "stop_pct": 0.015,
+      "take_pct": 0.03,
+      "reference_price": 47821.0
+    },
     {
       "agent": "claude",
       "timestamp": "2026-12-13T12:52:47+00:00",
